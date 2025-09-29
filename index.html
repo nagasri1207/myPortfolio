@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nagasri Bondili - Portfolio</title>
+    <style>
+        /* --- Basic Setup & Body Styling --- */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: #0A0A1A; /* Dark space-like background */
+            color: #E0E0E0; /* Light text color for readability */
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        /* --- Typography --- */
+        h1, h2, h3 {
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            font-size: 3rem;
+            color: #d1d9ff; /* Light blue for the main name */
+            text-align: center;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            color: #a988e7; /* Light purple for section titles */
+            padding-bottom: 10px;
+            border-bottom: 1px solid #444;
+            margin-top: 40px;
+        }
+
+        h3 {
+            font-size: 1.3rem;
+            color: #8cbce5; /* Light blue for sub-headings */
+        }
+        
+        p {
+            margin-bottom: 15px;
+        }
+
+        a {
+            color: #8cbce5; /* A consistent link color */
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        strong {
+            color: #e58cb4; /* Pinkish color for emphasis */
+        }
+
+        /* --- Header --- */
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .tagline {
+            font-size: 1.25rem;
+            color: #b0c4de; /* Lighter shade of blue */
+        }
+
+        /* --- Layout: Two-Column Grid --- */
+        .grid-container {
+            display: grid;
+            grid-template-columns: 1fr; /* Default to single column on small screens */
+            gap: 50px;
+            margin-bottom: 40px;
+        }
+
+        /* --- Projects Section --- */
+        .projects-intro {
+            margin-bottom: 20px;
+        }
+
+        .project-cards {
+            display: grid;
+            grid-template-columns: 1fr; /* Default to single column */
+            gap: 25px;
+        }
+
+        .project-card {
+            background-color: rgba(255, 255, 255, 0.05);
+            padding: 25px;
+            border-radius: 8px;
+            border: 1px solid #333;
+        }
+
+        .project-card h3 {
+            font-size: 1.4rem;
+            color: #8cbce5;
+            margin-bottom: 10px;
+        }
+        
+        .project-card .icon {
+            font-size: 1.5rem;
+            margin-right: 10px;
+        }
+
+        /* --- Specific Sections & Details --- */
+        .experience-details ul li::before {
+            content: '•';
+            color: #8cbce5;
+            display: inline-block;
+            width: 1em;
+            margin-left: -1em;
+        }
+
+        .experience-details ul {
+            padding-left: 1.5em;
+        }
+
+        .skills-list strong {
+            display: inline-block;
+            width: 180px; /* Aligns the skill details */
+        }
+        
+        .certification-item {
+            margin-bottom: 15px;
+        }
+        
+        /* --- Responsive Design for larger screens --- */
+        @media (min-width: 768px) {
+            .grid-container {
+                /* Activate two columns on screens wider than 768px */
+                grid-template-columns: 1fr 2fr;
+            }
+
+            .project-cards {
+                /* Activate three columns for projects on wider screens */
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Nagasri Bondili</h1>
+            <p class="tagline">Aspiring Software Engineer | Java, Python, C++, MySQL | 2025 Graduate</p>
+        </header>
+
+        <main>
+            <section class="grid-container">
+                <div class="left-column">
+                    <h3>Contact</h3>
+                    <p><a href="mailto:bondilinagasri@gmail.com">bondilinagasri@gmail.com</a></p>
+                    <p>9490541153</p>
+                    <p>Guntur, Andhra Pradesh, India</p>
+
+                    <h3 style="margin-top: 30px;">Online Profiles</h3>
+                    <ul>
+                        <li>LeetCode: <a href="https://leetcode.com/nagasrisingh/" target="_blank">nagasrisingh</a></li>
+                        <li>HackerRank: <a href="https://www.hackerrank.com/profile/nagasi" target="_blank">HackerRank Profile</a></li>
+                        <li>GitHub: <a href="https://github.com/nagasri1207" target="_blank">nagasri1207</a></li>
+                        <li>CodeChef: <a href="https://www.codechef.com/users/nagasri24" target="_blank">nagasri24</a></li>
+                    </ul>
+                </div>
+
+                <div class="right-column">
+                    <h3>Professional Summary</h3>
+                    <p>
+                        Dedicated IT student with hands-on experience in Java, Python, C, and MySQL. Successfully completed Infosys Springboard Internship 4.0, demonstrating strong technical capabilities. Continuously enhances problem-solving skills through active participation on LeetCode and CodeChef platforms.
+                    </p>
+
+                    <h3>Experience</h3>
+                    <div class="experience-details">
+                        <h4>Infosys Springboard Intern (May - July 2024)</h4>
+                        <ul>
+                            <li>Developed a robust and reusable cheque processing system using Python, OpenCV, and Tesseract OCR to extract cheque data from scanned PDFs, enhancing automation, processing speed, and accuracy.</li>
+                            <li>Utilized pdfplumber and PyMuPDF for PDF parsing; applied OpenCV preprocessing and fine-tuned Tesseract OCR to extract numerical and alphanumeric fields like account numbers, dates, and amounts from scanned cheques.</li>
+                            <li>Implemented field-level data validation using regular expressions (regex) to verify extracted details such as IFSC codes and account numbers, and used SQLite for secure and structured local storage.</li>
+                            <li>Built a Tkinter GUI for uploading PDFs, viewing results, and exporting structured data in CSV, JSON, Excel, and XML formats, reducing manual entry time by 83% and cutting processing time per cheque from 2 minutes to 20 seconds, enabling batch processing and automated data export.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section class="projects">
+                <h2>Key Projects and Contributions</h2>
+                <p class="projects-intro">
+                    My portfolio highlights practical applications of core engineering principles and advanced technologies, demonstrating a strong commitment to problem-solving and innovation.
+                </p>
+                <div class="project-cards">
+                    <div class="project-card">
+                        <h3><span class="icon">📄</span>Automated Cheque Data Extraction</h3>
+                        <p>Developed a Python-based system utilizing OCR and data validation to automate information extraction from scanned cheques, significantly enhancing processing efficiency during my Infosys internship.</p>
+                    </div>
+                    <div class="project-card">
+                        <h3><span class="icon">🧠</span>Medical Image Segmentation (UNET)</h3>
+                        <p>Implemented a UNET deep learning model for precise segmentation of medical images, showcasing expertise in neural networks, TensorFlow, and Keras for biomedical applications.</p>
+                    </div>
+                    <div class="project-card">
+                        <h3><span class="icon">🛒</span>Java Full Stack E-commerce Platform</h3>
+                        <p>Designed and built a full-stack e-commerce application using Java and J2EE, demonstrating proficiency in web services, database management (MySQL), and front-end development.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="grid-container">
+                <div class="left-column">
+                    <h3>Skills</h3>
+                    <div class="skills-list">
+                       <p><strong>Machine Learning:</strong> Deep Learning • UNET</p>
+                       <p><strong>Languages:</strong> Java, Python, C/C++, HTML/CSS</p>
+                       <p><strong>Concepts:</strong> DSA, OOPS, DBMS</p>
+                       <p><strong>Tools & IDEs:</strong> VS Code, Google Colab, Git, GitHub</p>
+                       <p><strong>Libraries:</strong> TensorFlow, Keras, OpenCV, Tesseract OCR, Scikit-learn, Pandas, NumPy</p>
+                       <p><strong>Soft Skills:</strong> Effective communication, Team Collaboration, Problem solving, Time Management</p>
+                    </div>
+                     <h3 style="margin-top: 30px;">Languages</h3>
+                    <p>English (Professional) • Telugu (Native) • Hindi (Native)</p>
+                </div>
+
+                <div class="right-column">
+                    <h3>Education</h3>
+                    <div>
+                        <h4>Vignan's Nirula Institute of Technology and Science</h4>
+                        <p>Bachelor of Technology in Information Technology</p>
+                        <p>GPA: 8.33 / 10 (2021–2025)</p>
+                    </div>
+                    <div style="margin-top: 20px;">
+                        <h4>Sri Chaitanya Junior College</h4>
+                        <p>Intermediate (MPC) – Percentage: 92.4% (2019–2021)</p>
+                    </div>
+                    <div style="margin-top: 20px;">
+                        <h4>The Children's School</h4>
+                        <p>SSC – GPA: 9.5 / 10 (2018–2019)</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="certs-publications">
+                <h2>Certifications & Achievements</h2>
+                <ul>
+                    <li class="certification-item"><strong>NPTEL Discipline Star</strong></li>
+                    <li class="certification-item"><strong>Java Full Stack – Wipro TalentNext:</strong> Completed the TalentNext course covering Java, J2EE, and Web Services. (May – Sep 2024)</li>
+                    <li class="certification-item"><strong>NPTEL:</strong> Problem Solving through Programming in C – 76% (Elite + Silver), Apr 2022.</li>
+                    <li class="certification-item"><strong>NPTEL:</strong> Programming in Java, Joy of Computing using Python – Elite, Apr 2023.</li>
+                    <li class="certification-item"><strong>Python Game Development:</strong> (Talentio Solutions), Sep 2022</li>
+                    <li class="certification-item"><strong>Infosys Springboard Courses:</strong> NLP, Deep Learning, AI, HTM L5, Python101 – Aug 2023.</li>
+                    <li class="certification-item"><strong>Machine Learning with Python:</strong> A Practical Introduction – IBM via edX, Mar 2024.</li>
+                </ul>
+                
+                <h2>Publications</h2>
+                <p>Presented research at the 6th International Conference on Multidisciplinary and Current Educational Research (ICMCER - 2025)</p>
+            </section>
+        </main>
+    </div>
+
+</body>
+</html>
